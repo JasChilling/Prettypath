@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213519605065",
+    "project_id": "pretty-path",
+    "storage_bucket": "pretty-path.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213519605065:android:7767f8a714de055f808e98",
+        "android_client_info": {
+          "package_name": "com.example.prettypath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeTxFMOQFzNAsYxcWjeh25C5GpEYFOE9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

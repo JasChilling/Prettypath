@@ -7,11 +7,8 @@ plugins {
 
 android {
     namespace = "com.example.prettypath"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 34
+
 
     defaultConfig {
         applicationId = "com.example.prettypath"
@@ -68,6 +65,11 @@ dependencies {
 
     // Add the dependencies for any other desired Firebase products
     // https://firebase.google.com/docs/android/setup#available-libraries
+    implementation("com.google.firebase:firebase-auth:24.0.1")
+    implementation("com.google.firebase:firebase-database:22.0.1")
+    implementation("com.google.firebase:firebase-storage:22.0.1")
+
+
 
 
 }

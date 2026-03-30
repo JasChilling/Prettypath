@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="185dp"
+        android:fontFamily="cursive"
+        android:text="Welcome To Pretty Path"
+        android:textAlignment="center"
+        android:textColor="@color/pink_main"
+        android:textSize="60sp"
+        android:textStyle="bold"
+        android:typeface="sans" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="364dp"
+        android:layout_height="148dp"
+        app:srcCompat="@drawable/tumblr_oz1v0nkbbc1vbdodoo1_400" />
+
+    <TextView
+
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="154dp"
+        android:fontFamily="serif"
+        android:text="Welcome to Pretty Path, your go-to space for discovering beauty, confidence, and self-expression. "
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:typeface="sans" />
+
+    <Button
+        android:id="@+id/productsBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="@color/pink_main"
+        android:text="✨ View Beauty Products"
+        android:textColor="@color/white"
+        android:background="@drawable/buttons"/>
+
+    <Button
+        android:id="@+id/logoutBtn"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/pink_soft"
+        android:text="Logout"
+        android:textColor="@color/pink_main"
+        android:background="@drawable/buttons"/>
+
+</LinearLayout>

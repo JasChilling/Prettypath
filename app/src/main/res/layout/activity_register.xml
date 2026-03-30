@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFF0F5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+
+        android:text="Create Account"
+        android:textSize="24sp"
+        android:layout_marginBottom="20dp"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"/>
+
+    <EditText
+        android:id="@+id/email"
+        android:hint="Email"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"/>
+
+    <Button
+        android:id="@+id/registerBtn"
+        android:text="Register"
+        android:backgroundTint="#FF69B4"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"/>
+</LinearLayout>

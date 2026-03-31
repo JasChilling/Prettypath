@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.example.prettypath"
-    compileSdk = 34
+    compileSdk = 35
 
 
     defaultConfig {

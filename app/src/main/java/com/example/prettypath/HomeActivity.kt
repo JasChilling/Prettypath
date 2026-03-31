@@ -14,6 +14,7 @@ class HomeActivity : AppCompatActivity() {
 
         val productsBtn = findViewById<Button>(R.id.productsBtn)
         val logoutBtn = findViewById<Button>(R.id.logoutBtn)
+        val loginBtn = findViewById<Button>(R.id.loginBtn)
 
         productsBtn.setOnClickListener {
             startActivity(Intent(this, ProductActivity::class.java))
@@ -24,5 +25,10 @@ class HomeActivity : AppCompatActivity() {
             startActivity(Intent(this, LoginActivity::class.java))
             finish()
         }
+        loginBtn.setOnClickListener{
+            startActivity(Intent(this, LoginActivity::class.java))
+
+        }
+
     }
 }

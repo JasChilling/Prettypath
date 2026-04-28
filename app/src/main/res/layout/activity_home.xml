@@ -1,68 +1,246 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:background="@color/white"
-
-    android:orientation="vertical"
-    android:padding="24dp"
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/homeScroll"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="185dp"
-        android:fontFamily="cursive"
-        android:text="Welcome To Pretty Path"
-        android:textAlignment="center"
-        android:textColor="@color/pink_main"
-        android:textSize="60sp"
-        android:textStyle="bold"
-        android:typeface="sans" />
-
-    <ImageView
-        android:id="@+id/imageView4"
-        android:layout_width="364dp"
-        android:layout_height="148dp"
-        app:srcCompat="@drawable/tumblr_oz1v0nkbbc1vbdodoo1_400" />
-
-    <TextView
-
-        android:id="@+id/textView"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="128dp"
-        android:fontFamily="serif"
-        android:text="Welcome to Pretty Path, your go-to space for discovering beauty, confidence, and self-expression. "
-        android:textAlignment="center"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:typeface="sans" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
-    <Button
-        android:id="@+id/productsBtn"
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:layout_marginBottom="15dp"
-        android:backgroundTint="@color/pink_main"
-        android:text="✨ View Beauty Products"
-        android:textColor="@color/white"
-        android:background="@drawable/buttons"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
 
-    <Button
-        android:id="@+id/loginBtn"
-        android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:background="@drawable/buttons"
-        android:backgroundTint="@color/pink_soft"
-        android:text="LogIn"
-        android:layout_marginBottom="15dp"
-        android:textColor="@color/pink_main" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pretty Path"
+                android:textColor="@color/text_dark"
+                android:textSize="24sp"
+                android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/logoutBtn"
-        android:layout_width="match_parent"
-        android:layout_height="46dp"
-        android:background="@drawable/buttons"
-        android:backgroundTint="@color/pink_soft"
-        android:text="Logout"
-        android:textColor="@color/pink_main" />
-</LinearLayout>
+            <FrameLayout
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="12dp">
+
+                <Button
+                    android:id="@+id/cartBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/buttons"
+                    android:backgroundTint="@color/pink_soft"
+                    android:text="&#x1F6D2;"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/cartBadge"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_badge"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <Button
+                android:id="@+id/logoutBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:background="@drawable/buttons"
+                android:backgroundTint="@color/pink_soft"
+                android:text="Logout"
+                android:textColor="@color/pink_main" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/adminControls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/addProductBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/buttons"
+                android:backgroundTint="@color/pink_soft"
+                android:text="+ Add Product"
+                android:textColor="@color/pink_main"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/manageUsersBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/buttons"
+                android:backgroundTint="@color/pink_soft"
+                android:text="Manage Users"
+                android:textColor="@color/pink_main"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Welcome to Pretty Path"
+                android:textColor="@color/text_dark"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Discover beauty and wellness favorites curated for your daily routine"
+                android:textColor="@color/text_subtle"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/shopNowBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/buttons"
+                android:backgroundTint="@color/text_dark"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Shop Now"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hot Deals &amp; Sales"
+                android:textColor="@color/text_dark"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Limited time offers on our best-selling items"
+                android:textColor="@color/text_subtle" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/saleRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/productsSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Our Products"
+                android:textColor="@color/text_dark"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Handpicked items just for you"
+                android:textColor="@color/text_subtle" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/filterAllBtn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_filter_button"
+                        android:text="All"
+                        android:textColor="@color/filter_button_text" />
+
+                    <Button
+                        android:id="@+id/filterSkinBtn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_filter_button"
+                        android:text="Skin Care"
+                        android:textColor="@color/filter_button_text" />
+
+                    <Button
+                        android:id="@+id/filterNailsBtn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_filter_button"
+                        android:text="Nail Care"
+                        android:textColor="@color/filter_button_text" />
+
+                    <Button
+                        android:id="@+id/filterDietsBtn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_filter_button"
+                        android:text="Diets"
+                        android:textColor="@color/filter_button_text" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/productsRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

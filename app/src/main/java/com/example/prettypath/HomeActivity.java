@@ -1,12 +1,12 @@
 package com.example.prettypath;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.google.firebase.auth.FirebaseAuth;
 
 public class HomeActivity extends AppCompatActivity {
 
@@ -23,7 +23,8 @@ public class HomeActivity extends AppCompatActivity {
 				startActivity(new Intent(HomeActivity.this, com.example.prettypath.ProductActivity.class)));
 
 		logoutBtn.setOnClickListener(v -> {
-			FirebaseAuth.getInstance().signOut();
+			SharedPreferences prefs = getSharedPreferences("prettypath_prefs", MODE_PRIVATE);
+			prefs.edit().remove("user_email").apply();
 			startActivity(new Intent(HomeActivity.this, com.example.prettypath.LoginActivity.class));
 			finish();
 		});

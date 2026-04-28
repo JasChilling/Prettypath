@@ -2,7 +2,9 @@
 <resources>
 
     <style name="Theme.PrettyPath" parent="Theme.AppCompat.Light.NoActionBar">
-
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/pink_soft</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 
 </resources>

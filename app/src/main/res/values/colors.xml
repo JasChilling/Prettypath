@@ -10,4 +10,10 @@
     <color name="pink_main">#FF6F91</color>
     <color name="pink_soft">#FFF0F5</color>
     <color name="text_dark">#333333</color>
+    <color name="text_subtle">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="hero_top">#F3C1E2</color>
+    <color name="badge_red">#EF4444</color>
+    <color name="border_light">#E5E7EB</color>
+    <color name="filter_bg">#F3F4F6</color>
 </resources>
